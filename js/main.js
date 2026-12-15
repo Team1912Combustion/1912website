@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!countdownTimer) return;
 
         // Set the target date (Magnolia Regional: March 18th, 2026 first day)
-        const targetDate = new Date('2026-09-19T09:00:00-05:00').getTime();
+        const targetDate = new Date('2026-12-19T09:00:00-05:00').getTime();
 
         function updateCountdown() {
             const now = new Date().getTime();
@@ -122,10 +122,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 const countdownContent = document.querySelector('.countdown-content');
                 if (countdownContent) {
                     countdownContent.innerHTML = `
-                        <h1 class="countdown-title"> The 2026 Red Stick Rumble is Here!</h1>
+                        <h1 class="countdown-title"> The Camelia City RoboFest is Here!</h1>
                         <div class="event-details">
-                            <p class="event-date">September 19th, 2026 • Offseason</p>
-                            <p class="event-location"> Denham Springs High School, Denham Springs, LA</p>
+                            <p class="event-date">December 19th, 2026 • Offseason</p>
+                            <p class="event-location"> Northshore High School, Slidell, LA</p>
                         </div>
                     `;
                 }
