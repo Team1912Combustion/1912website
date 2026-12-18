@@ -1,5 +1,5 @@
 const calendarId = '90a3586041a9c8485e6dce001b5d55eeb67079f2af6710575650a13116c27426@group.calendar.google.com';
-const apiKey = 'AIzaSyDFk7BVAYxUIngHdDOnVFD14XhnqdOSFDc';
+const apiKey = 'AIzaSyAWlfaTxOnVo6fVm3d8wNHQtJjuPFAGwbs';
 const calendarEventsContainer = document.getElementById('calendar-events');
 const loadMoreBtn = document.getElementById('load-more-btn');
 const noMoreMsg = document.getElementById('no-more-msg');
