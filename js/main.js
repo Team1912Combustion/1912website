@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <h1 class="countdown-title"> The 2027 FRC Season Has Been Announced!</h1>
                         <div class="event-details">
                             <p class="event-date">January 9th, 2027 • Start Of Season</p>
-                           // <p class="event-location"> Northshore High School, Slidell, LA</p>
+                            <!-- <p class="event-location">Northshore High School, Slidell, LA</p> -->
                         </div>
                     `;
                 }
