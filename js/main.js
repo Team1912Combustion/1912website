@@ -122,10 +122,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 const countdownContent = document.querySelector('.countdown-content');
                 if (countdownContent) {
                     countdownContent.innerHTML = `
-                        <h1 class="countdown-title"> The Camelia City RoboFest is Here!</h1>
+                        <h1 class="countdown-title"> The 2027 FRC Season Has Been Announced!</h1>
                         <div class="event-details">
-                            <p class="event-date">December 19th, 2026 • Offseason</p>
-                            <p class="event-location"> Northshore High School, Slidell, LA</p>
+                            <p class="event-date">January 9th, 2027 • Start Of Season</p>
+                           // <p class="event-location"> Northshore High School, Slidell, LA</p>
                         </div>
                     `;
                 }
